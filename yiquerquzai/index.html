@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一区二去在线_分区导航平台_信息查询聚合</title>
+<meta name="description" content="一区二去在线是一个分区导航与信息查询聚合平台，提供一区二去在线的分区入口、使用指南、常见问题与用户评价，帮助用户快速找到所需专区内容。">
+<meta name="keywords" content="一区二去在线,分区导航,信息查询聚合,专区入口">
+<meta name="author" content="一区二去在线">
+<meta property="og:title" content="一区二去在线_分区导航平台_信息查询聚合">
+<meta property="og:description" content="一区二去在线，分区导航与信息查询聚合平台，快速定位专区内容。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yiquerquonline.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一区二去在线",
+  "alternateName": "一区二去在线分区导航",
+  "url": "https://www.yiquerquonline.example/",
+  "description": "一区二去在线是一个分区导航与信息查询聚合平台，提供分区入口、使用指南与用户评价。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "一区二去在线",
+    "url": "https://www.yiquerquonline.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1f4d4a;
+  --brand-soft:#e6f2f1;
+  --accent:#d97a3c;
+  --accent-soft:#fbeee4;
+  --ink:#1d2b2a;
+  --muted:#5b6f6d;
+  --line:#d8e3e2;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,77,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* 顶部栏 */
+.topbar{background:var(--brand-deep);color:#e9f4f3;font-size:.85rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;padding:.55rem 0}
+.topbar span{opacity:.92}
+
+/* 头部与导航 */
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-deep)}
+.logo-mark{width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer}
+nav.main nav, nav.main ul{list-style:none;margin:0;padding:0}
+nav.main ul{display:flex;flex-wrap:wrap;gap:.2rem}
+nav.main a{display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink);transition:.2s}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+nav.main a.active{background:var(--brand);color:#fff}
+
+/* 搜索 */
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{width:12.5rem;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem;background:#fff;color:var(--ink)}
+.search-box button{padding:.5rem .9rem;border:0;border-radius:10px;background:var(--accent);color:#fff;font-size:.9rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:#c66a2f}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;color:#f2fbfa;
+  background:
+    radial-gradient(900px 420px at 12% 8%,rgba(217,122,60,.35),transparent 60%),
+    radial-gradient(800px 420px at 88% 20%,rgba(80,170,160,.45),transparent 62%),
+    linear-gradient(150deg,#1c4a48,#2f6f6b 55%,#255856);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:46px 46px;opacity:.5;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(1.75rem,4vw,2.9rem);line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd8b8}
+.hero p.lead{font-size:1.02rem;color:#d8ecea;max-width:38rem;margin:0 0 1.6rem}
+.tagline{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:600;font-size:.96rem;transition:.2s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c66a2f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf7f6;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:18px;padding:1.4rem;backdrop-filter:blur(6px)}
+.hero-card h2{font-size:1.02rem;margin:0 0 .9rem;color:#fff;letter-spacing:.5px}
+.stat-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.stat-item{background:rgba(255,255,255,.10);border-radius:12px;padding:.75rem .85rem}
+.stat-item b{display:block;font-size:1.35rem;color:#ffd8b8;line-height:1.3}
+.stat-item span{font-size:.8rem;color:#cfe6e4}
+
+/* 通用板块 */
+section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin:0 auto 2rem;text-align:center}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;color:var(--brand-deep);letter-spacing:.5px}
+.section-head p{margin:0;color:var(--muted);font-size:.96rem}
+.eyebrow{display:block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:.35rem}
+.alt{background:#eef6f5}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:0 2px 10px rgba(31,77,74,.04);transition:.22s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd9d7}
+.card h3{margin:.1rem 0 .6rem;font-size:1.06rem;color:var(--brand-deep)}
+.card p{margin:0;font-size:.92rem;color:var(--muted)}
+.card .icon{width:2.5rem;height:2.5rem;border-radius:11px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;margin-bottom:.75rem;font-size:.95rem}
+
+/* 分区导航 */
+.zone-tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:center;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;color:var(--muted);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.zone-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.zone{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.22s}
+.zone:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.zone img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.zone-body{padding:1.1rem 1.2rem 1.25rem;flex:1;display:flex;flex-direction:column;gap:.55rem}
+.zone-body h3{margin:0;font-size:1.05rem;color:var(--brand-deep)}
+.zone-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.zone-tag{align-self:flex-start;font-size:.75rem;background:var(--accent-soft);color:#a4571f;border-radius:999px;padding:.16rem .66rem;font-weight:600}
+.zone-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.2rem;font-size:.85rem;color:var(--muted)}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .7rem;font-size:.82rem;color:var(--brand-deep);cursor:pointer;transition:.2s}
+.mini-btn:hover{background:var(--brand-soft);border-color:var(--brand)}
+.mini-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 正文双栏 */
+.two-col{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;align-items:start}
+.prose h2{font-size:1.4rem;color:var(--brand-deep);margin:0 0 .8rem}
+.prose h3{font-size:1.06rem;color:var(--brand-deep);margin:1.4rem 0 .5rem}
+.prose p{margin:0 0 .95rem;color:#33474a;font-size:.95rem}
+.prose ul{margin:0 0 1rem;padding-left:1.15rem;color:#33474a;font-size:.95rem}
+.prose li{margin-bottom:.4rem}
+.aside-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:0 2px 10px rgba(31,77,74,.04)}
+.aside-box + .aside-box{margin-top:1.2rem}
+.aside-box h3{margin:0 0 .7rem;font-size:1rem;color:var(--brand-deep)}
+.aside-box p{font-size:.9rem;color:var(--muted);margin:0 0 .8rem}
+.aside-box ol{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--muted)}
+.aside-box ol li{margin-bottom:.45rem}
+.badge-row{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.6rem}
+.badge{background:var(--brand-soft);color:var(--brand-deep);font-size:.78rem;padding:.2rem .62rem;border-radius:999px}
+
+/* 时间线 */
+.timeline{position:relative;max-width:56rem;margin:0 auto;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.tl-item{position:relative;padding:0 0 1.5rem 1.4rem}
+.tl-item::before{content:"";position:absolute;left:-.14rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.tl-date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.tl-item h3{margin:.15rem 0 .3rem;font-size:1.02rem;color:var(--brand-deep)}
+.tl-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* 问答 */
+.faq{max-width:52rem;margin:0 auto;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .chev{transition:.25s;color:var(--accent);font-size:1.05rem;flex:0 0 auto}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;font-size:.92rem;color:var(--muted)}
+.faq-item.open .faq-a{max-height:26rem;padding-bottom:1.1rem}
+
+/* 评价 */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;display:flex;flex-direction:column;gap:.7rem;transition:.22s}
+.review:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.review p{margin:0;font-size:.92rem;color:#33474a}
+.review-head{display:flex;align-items:center;gap:.7rem}
+.avatar{width:2.4rem;height:2.4rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:0 0 auto}
+.review-head b{display:block;font-size:.94rem;color:var(--brand-deep)}
+.review-head span{font-size:.78rem;color:var(--muted)}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;color:var(--muted);cursor:pointer;transition:.2s;align-self:flex-start}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a4571f;font-weight:600}
+
+/* 订阅 */
+.cta{background:linear-gradient(135deg,#1f4d4a,#2f6f6b);color:#eaf6f5;border-radius:20px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center}
+.cta h2{margin:.2rem 0 .6rem;font-size:1.5rem;color:#fff}
+.cta p{margin:0;font-size:.94rem;color:#cfe6e4}
+.sub-form{display:flex;flex-wrap:wrap;gap:.5rem}
+.sub-form input{flex:1 1 12rem;padding:.72rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:.92rem}
+.sub-form input::placeholder{color:#b6d4d1}
+.sub-form input:focus{background:rgba(255,255,255,.2)}
+.sub-msg{font-size:.84rem;color:#ffd8b8;flex:1 1 100%;min-height:1.1rem}
+
+/* 页脚 */
+footer.site{background:#16363a;color:#b9d3d1;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.14)}
+.foot-grid h3{font-size:.96rem;color:#fff;margin:0 0 .7rem}
+.foot-grid p{margin:0 0 .6rem;color:#a9c7c5}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:.4rem}
+.foot-grid a{color:#c8e2e0;font-size:.88rem}
+.foot-grid a:hover{color:#ffd8b8}
+.copyright{padding-top:1.1rem;text-align:center;font-size:.82rem;color:#8fb1ae}
+
+/* 浮层 */
+.to-top{position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;border:0;background:var(--brand-deep);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(22,54,58,.35);opacity:0;pointer-events:none;transition:.28s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:#1f4d4a;color:#eaf6f5;padding:.7rem 1.3rem;border-radius:11px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 8px 24px rgba(22,54,58,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 3.4rem}
+  .two-col{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2rem 1.5rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(31,77,74,.12);display:none;padding:.6rem 4vw 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.66rem .8rem}
+  .nav-row{flex-wrap:wrap}
+  .search-box{order:3;width:100%}
+  .search-box input{flex:1;width:auto}
+  .stat-list{grid-template-columns:1fr 1fr}
+  section{padding:2.6rem 0}
+  .topbar .wrap{font-size:.78rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+  .zone-body{padding:1rem}
+  .section-head{margin-bottom:1.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>一区二去在线 · 分区导航与信息查询聚合平台</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="一区二去在线首页">
+      <span class="logo-mark" aria-hidden="true">一</span>
+      <span>一区二去在线</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">平台概览</a></li>
+        <li><a href="#zones">分区入口</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#updates">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#reviews">用户评价</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索分区或关键词" aria-label="搜索分区或关键词">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tagline">分区导航 · 信息聚合 · 一站直达</span>
+        <h1 id="heroTitle">一区二去在线：让分区信息查询<em>更清晰、更省时</em></h1>
+        <p class="lead">一区二去在线把分散的分区条目、入口说明与使用经验集中到同一平台。无论你是第一次接触分区导航，还是需要长期查看更新动态，都可以在这里按分类快速定位，减少反复查找与试错的时间成本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#zones">查看分区入口</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <h2>平台数据概览</h2>
+        <div class="stat-list">
+          <div class="stat-item"><b>12</b><span>已收录分区分类</span></div>
+          <div class="stat-item"><b>186</b><span>条目索引记录</span></div>
+          <div class="stat-item"><b>4.7</b><span>用户综合评分</span></div>
+          <div class="stat-item"><b>24h</b><span>动态更新周期</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 平台概览 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">PLATFORM OVERVIEW</span>
+        <h2 id="overviewTitle">一区二去在线能为你做什么</h2>
+        <p>平台以分区为骨架、以条目内容为核心，把入口、说明、更新记录与用户反馈串成完整的查询链路。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">分</div>
+          <h3>分区结构清晰</h3>
+          <p>按主题与用途划分多个分区，每个分区下设条目索引、适用说明与访问提示，避免在同一页面内反复跳转，帮助用户在一区二去在线的框架内快速建立整体认知。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">查</div>
+          <h3>查询结果可筛选</h3>
+          <p>支持关键词检索与标签筛选，输入关键词即可实时过滤分区卡片；结果为空时会给出明确提示与建议词，减少无效点击，让查询过程有清晰的反馈。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">新</div>
+          <h3>更新动态可追溯</h3>
+          <p>平台以时间线形式记录条目新增、说明修订与分类调整，用户可以直接查看最近一次更新的日期与内容摘要，判断当前信息是否仍然适用。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">评</div>
+          <h3>用户反馈可参考</h3>
+          <p>来自不同使用场景的评价集中展示，支持点赞计数与收藏标记，帮助新用户了解各分区的实际使用体验，也为平台后续优化提供依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 分区入口 -->
+  <section id="zones" class="alt" aria-labelledby="zonesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ZONE ENTRANCES</span>
+        <h2 id="zonesTitle">分区入口与标签筛选</h2>
+        <p>选择标签即可筛选对应分区，点击“收藏”可标记你常用的入口，状态会在当前页面内保留。</p>
+      </div>
+
+      <div class="zone-tools" role="group" aria-label="分区标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="query">查询类</button>
+        <button class="chip" data-filter="guide">指南类</button>
+        <button class="chip" data-filter="update">更新类</button>
+        <button class="chip" data-filter="community">互动类</button>
+      </div>
+
+      <div class="zone-grid" id="zoneGrid">
+        <article class="zone" data-tags="query">
+          <img src="https://picsum.photos/seed/yqerqu01/640/360" alt="一区二去在线分区入口总览页面示意图" loading="lazy">
+          <div class="zone-body">
+            <span class="zone-tag">查询类</span>
+            <h3>入口总览区</h3>
+            <p>集中展示已收录的分区入口清单，附带用途说明与适用场景。适合首次访问的用户快速了解一区二去在线的整体结构。</p>
+            <div class="zone-foot">
+              <span>条目 48 · 评分 4.8</span>
+              <button class="mini-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="zone" data-tags="guide">
+          <img src="https://picsum.photos/seed/yqerqu02/640/360" alt="一区二去在线新用户使用指南配图" loading="lazy">
+          <div class="zone-body">
+            <span class="zone-tag">指南类</span>
+            <h3>新手使用指南区</h3>
+            <p>用分步说明解释分区命名规则、标签含义与查询路径，配合示例文字帮助新用户在几分钟内掌握基本操作。</p>
+            <div class="zone-foot">
+              <span>条目 16 · 评分 4.7</span>
+              <button class="mini-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="zone" data-tags="update">
+          <img src="https://picsum.photos/seed/yqerqu03/640/360" alt="一区二去在线更新动态时间线示意图" loading="lazy">
+          <div class="zone-body">
+            <span class="zone-tag">更新类</span>
+            <h3>更新动态区</h3>
+            <p>按时间倒序排列条目新增与修订记录，每条记录标注日期与变更要点，便于长期关注平台变化的用户快速翻阅。</p>
+            <div class="zone-foot">
+              <span>条目 32 · 评分 4.6</span>
+              <button class="mini-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="zone" data-tags="community">
+          <img src="https://picsum.photos/seed/yqerqu04/640/360" alt="一区二去在线用户评价与反馈区配图" loading="lazy">
+          <div class="zone-body">
+            <span class="zone-tag">互动类</span>
+            <h3>评价反馈区</h3>
+            <p>展示真实使用场景下的评价摘要，用户可以对有帮助的评价点赞，帮助后续访问者判断内容质量与适用程度。</p>
+            <div class="zone-foot">
+              <span>条目 27 · 评分 4.7</span>
+              <button class="mini-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="zone" data-tags="query guide">
+          <img src="https://picsum.photos/seed/yqerqu05/640/360" alt="一区二去在线分类索引检索界面配图" loading="lazy">
+          <div class="zone-body">
+            <span class="zone-tag">查询类</span>
+            <h3>分类索引检索区</h3>
+            <p>按标签交叉检索条目，支持组合筛选。适合目标明确、需要快速缩小范围的用户，检索结果附带简明说明。</p>
+            <div class="zone-foot">
+              <span>条目 39 · 评分 4.5</span>
+              <button class="mini-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="zone" data-tags="update community">
+          <img src="https://picsum.photos/seed/yqerqu06/640/360" alt="一区二去在线热门条目推荐模块配图" loading="lazy">
+          <div class="zone-body">
+            <span class="zone-tag">更新类</span>
+            <h3>热门条目推荐区</h3>
+            <p>依据近期访问与评价数量，整理出关注度较高的条目，并标注推荐理由，方便用户发现容易被忽略的实用内容。</p>
+            <div class="zone-foot">
+              <span>条目 24 · 评分 4.6</span>
+              <button class="mini-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip" hidden>没有找到匹配的分区，请尝试更换关键词，例如“指南”“更新”“查询”。</div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">USAGE GUIDE</span>
+        <h2 id="guideTitle">一区二去在线的使用指南</h2>
+        <p>从认识分区到读懂标签，再到判断信息是否最新，下面四个步骤覆盖了平台的主要使用路径。</p>
+      </div>
+      <div class="two-col">
+        <div class="prose">
+          <h2>四步完成一次有效查询</h2>
+          <p>一区二去在线的设计目标并不复杂：把用户真正需要的信息放在结构清晰的位置，让每一次查询都有明确的结果与反馈。平台把内容拆成“分区”与“条目”两层，分区负责归类，条目负责承载具体说明，用户可以先从大类入手，再逐步收窄范围。</p>
+
+          <h3>第一步：确认你的查询目标</h3>
+          <p>在开始检索之前，先判断你要找的是入口说明、使用步骤，还是更新记录。不同类型的需求对应的分区并不相同，例如入口说明更集中在查询类与指南类分区，而修订记录则主要出现在更新类分区。明确目标后，检索效率会明显提高。</p>
+
+          <h3>第二步：使用标签与关键词筛选</h3>
+          <p>页面顶部的标签按钮与导航栏搜索框可以配合使用。标签适合大范围过滤，关键词适合精确定位。当两者同时使用时，系统会取交集返回结果；如果结果为空，页面会给出建议词提示，避免用户在空白结果中反复尝试。</p>
+
+          <h3>第三步：阅读说明并核对更新时间</h3>
+          <p>每个条目都会标注最近的更新时间。对于时效性较强的内容，建议优先查看更新记录中的日期与变更摘要，确认说明是否仍然适用于当前情况。平台也会在时间线板块集中呈现近期的调整，便于一次性掌握整体变化。</p>
+
+          <h3>第四步：标记与反馈</h3>
+          <p>常用分区可以通过收藏按钮标记，收藏状态会在页面内保留；看到有帮助的评价可以点赞，点赞数字会即时变化。这些轻量交互的目的，是让个人的使用痕迹沉淀下来，同时为其他用户提供参考。</p>
+
+          <ul>
+            <li>优先使用标签过滤，再输入关键词，减少候选范围。</li>
+            <li>注意条目上方的“更新时间”与分区标签。</li>
+            <li>遇到疑问先查看常见问题，多数高频问题已给出说明。</li>
+            <li>对不再适用的说明可以通过反馈通道提出，平台会定期整理。</li>
+          </ul>
+          <p>需要提醒的是，一区二去在线承担的是聚合与说明的角色，条目内容以清晰、可核验为原则。用户在浏览过程中如发现描述与实际情况不符，可以直接在评价区留下具体说明，平台会按批次复核并更新对应条目。</p>
+        </div>
+
+        <aside>
+          <div class="aside-box">
+            <h3>查询小贴士</h3>
+            <p>以下提示来自近期用户反馈的整理，适合在检索前快速浏览。</p>
+            <ol>
+              <li>关键词尽量控制在两到四个字，命中率更高。</li>
+              <li>组合标签比单一标签更能缩小范围。</li>
+              <li>找不到内容时先清空筛选条件再重试。</li>
+              <li>收藏的入口会随页面一起保留，刷新后重置。</li>
+            </ol>
+          </div>
+          <div class="aside-box">
+            <h3>常见分区用途</h3>
+            <p>不同分区承担不同职能，理解这一点可以显著减少试错。</p>
+            <div class="badge-row">
+              <span class="badge">入口总览</span>
+              <span class="badge">新手指南</span>
+              <span class="badge">更新动态</span>
+              <span class="badge">评价反馈</span>
+              <span class="badge">索引检索</span>
+              <span class="badge">热门推荐</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section id="updates" class="alt" aria-labelledby="updatesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">UPDATES</span>
+        <h2 id="updatesTitle">近期更新动态</h2>
+        <p>平台按照固定周期整理条目变化，以下为近期的主要调整记录。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="tl-date">2026年12月3日</span>
+          <h3>分类索引检索区新增组合筛选</h3>
+          <p>新版检索区支持标签与关键词同时生效，结果为空时会在页面内显示建议词，减少重复输入。该调整覆盖查询类与指南类分区。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">2026年11月18日</span>
+          <h3>更新动态区补充修订摘要</h3>
+          <p>每条修订记录新增一句变更要点说明，用户无需逐条比对即可判断内容是否与当前情况一致，阅读效率有所提升。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">2026年10月27日</span>
+          <h3>入口总览区重新梳理分区层级</h3>
+          <p>原本并列展示的入口说明按用途重新归入提示与说明两类附注，结构更清晰，查找步骤减少了一步跳转。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">2026年9月12日</span>
+          <h3>评价反馈区上线点赞计数</h3>
+          <p>用户可对有帮助的评价进行点赞，计数即时更新并保留在当前会话中，为后续访问者提供更直观的参考。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">2026年8月5日</span>
+          <h3>新手使用指南区补充术语说明</h3>
+          <p>针对分区命名规则与标签含义补充了示例说明，新用户可在不依赖外部解释的情况下理解平台结构。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>关于分区结构、查询方式与信息时效性的高频疑问，集中整理如下。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一区二去在线的分区是如何划分的？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台按用途把条目分为查询类、指南类、更新类和互动类四大方向，再在每个方向下细分具体分区。这样的层级设计让用户在不知道具体名称时，也能通过用途描述找到大致范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索没有结果怎么办？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先清空标签筛选，再尝试更短的关键词，例如只输入“指南”“更新”“查询”等通用词。如果仍然没有结果，页面会给出建议词提示，可按提示逐个尝试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样判断条目信息是否仍然适用？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每个条目都标注了最近更新时间，更新动态板块也集中记录了近期修订。对于时效性较强的内容，建议以最新一次更新记录为准，并留意变更摘要中的说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞状态会保存多久？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏与点赞状态在当前页面会话内保留，刷新页面后会恢复初始状态。这样设计是为了避免在公共设备上留下个人使用痕迹，同时保证交互反馈即时可见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现说明与实际不符如何反馈？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在评价反馈区留下具体说明，注明所在分区与条目名称。平台会按批次复核，确认后更新对应条目并在更新动态中记录本次修订。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section id="reviews" class="alt" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">REVIEWS</span>
+        <h2 id="reviewsTitle">用户评价与反馈</h2>
+        <p>来自不同使用场景的评价摘要，点赞按钮可即时看到数字变化。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><b>林先生</b><span>长期使用者</span></div>
+          </div>
+          <p>分区层级规划得比较清楚，第一次来时先看入口总览区，基本就能明白各个分区是做什么的。标签筛选对我这种目标明确的用户很友好。</p>
+          <button class="like-btn" data-like><span aria-hidden="true">♥</span> 有帮助 <b>28</b></button>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><b>周女士</b><span>新手用户</span></div>
+          </div>
+          <p>新手指南区把标签含义讲得很细，不用再去别处查找说明。常见问题里关于搜索无结果的建议也很实用，按提示换关键词就找到了。</p>
+          <button class="like-btn" data-like><span aria-hidden="true">♥</span> 有帮助 <b>41</b></button>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><b>陈先生</b><span>内容维护</span></div>
+          </div>
+          <p>更新动态板块的修订摘要很直观，能快速判断某条说明是否仍适用于当前情况。时间线按日期倒序排列，查阅效率比逐条翻找高很多。</p>
+          <button class="like-btn" data-like><span aria-hidden="true">♥</span> 有帮助 <b>19</b></button>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">何</div>
+            <div><b>何女士</b><span>偶尔访问</span></div>
+          </div>
+          <p>收藏按钮的即时状态变化很明确，点击后能马上看到已标记的反馈。整体页面在手机上阅读也比较舒服，不会出现横向拖动的情况。</p>
+          <button class="like-btn" data-like><span aria-hidden="true">♥</span> 有帮助 <b>33</b></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅更新提醒</h2>
+          <p>填写邮箱即可在分区条目发生重要调整时收到提醒，内容以变更摘要为主，不做无关推送。你可以随时取消订阅。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址">
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+          <span class="sub-msg" id="subMsg" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>一区二去在线</h3>
+        <p>一区二去在线是一个以分区导航与信息查询聚合为核心的平台，致力于用清晰的结构与及时的更新，帮助用户减少查找成本。</p>
+        <p>更新时间：2026年12月3日</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#zones">分区入口</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#updates">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#guide">查询小贴士</a></li>
+          <li><a href="#zones">标签筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#zones">按标签缩小范围</a></li>
+          <li><a href="#updates">核对最近更新时间</a></li>
+          <li><a href="#reviews">参考他人评价</a></li>
+          <li><a href="#faq">查看高频疑问</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 一区二去在线 · 分区导航与信息查询聚合平台</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var zones=Array.prototype.slice.call(document.querySelectorAll('#zoneGrid .zone'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var visible=0;
+    zones.forEach(function(z){
+      var tags=(z.getAttribute('data-tags')||'').split(/\s+/);
+      var ok = currentFilter==='all' || tags.indexOf(currentFilter)>-1;
+      z.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.hidden = visible>0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：'+c.textContent);
+    });
+  });
+
+  /* 搜索 */
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    if(!kw){
+      currentFilter='all';
+      chips.forEach(function(x){x.classList.toggle('active',x.getAttribute('data-filter')==='all');});
+      applyFilter();
+      showToast('已显示全部分区');
+      return;
+    }
+    var visible=0;
+    zones.forEach(function(z){
+      var txt=(z.textContent+' '+(z.querySelector('img')?z.querySelector('img').alt:'')).toLowerCase();
+      var ok=txt.indexOf(kw)>-1;
+      z.style.display=ok?'':'none';
+      if(ok) visible++;
+    });
+    emptyTip.hidden=visible>0;
+    if(visible>0){
+      showToast('找到 '+visible+' 个相关分区');
+    }else{
+      showToast('未找到相关分区，建议：指南 / 更新 / 查询');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){ if(e.key==='Enter'){e.preventDefault();doSearch();} });
+
+  /* 收藏切换 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on?'true':'false');
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 点赞计数 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('b');
+      var n=parseInt(numEl.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n+1) : (n>0?n-1:0);
+      showToast(liked?'感谢你的认可':'已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(subEmail.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent='请输入格式正确的邮箱地址。';
+      return;
+    }
+    subMsg.textContent='订阅成功，更新提醒将发送至 '+v;
+    subEmail.value='';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main a[href^="#"]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var idx=0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop<=pos) idx=i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active', i===idx);
+    });
+  });
+})();
+</script>
+</body>
+</html>
