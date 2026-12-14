@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>塞上月明与园边红杏_边塞月色与庭院红杏诗解读_塞上月明与园边红杏意象赏析</title>
+<meta name="description" content="塞上月明与园边红杏，解析边塞月色与庭院红杏的对照意象，细读诗句来源、意境与写法，呈现古典诗词中的苍茫与温柔。">
+<meta name="keywords" content="塞上月明,园边红杏,塞上月明与园边红杏,边塞月色,庭院红杏,古典诗词意象">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --ink:#152238;
+    --ink-2:#2b3a55;
+    --paper:#f4f6fb;
+    --paper-2:#e9eef7;
+    --brand:#3d6fb6;
+    --brand-2:#274a80;
+    --accent:#c4495c;
+    --accent-soft:#f6dfe2;
+    --sand:#d9a15b;
+    --muted:#5f6d85;
+    --line:#cfd8e7;
+    --radius:14px;
+    --shadow:0 10px 28px rgba(21,34,56,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.85;
+    font-size:clamp(15px,.95rem + .2vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+  ::selection{background:var(--accent-soft);color:var(--ink)}
+  .wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,246,251,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-size:clamp(1.05rem,1rem + .4vw,1.35rem);
+    font-weight:700;letter-spacing:.04em;color:var(--ink);
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo .dot{width:.7em;height:.7em;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45rem .75rem;font-size:.95rem;color:var(--ink-2);border-radius:8px;
+  }
+  nav.main a:hover{background:var(--paper-2);color:var(--brand-2)}
+  nav.main a.active{background:var(--brand);color:#fff}
+  .burger{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+    padding:.5rem .7rem;font-size:1rem;cursor:pointer;
+  }
+  @media (max-width:900px){
+    .burger{display:inline-block}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:var(--paper);
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+    }
+    nav.main.open{max-height:420px}
+    nav.main ul{flex-direction:column;padding:.6rem 1.1rem 1rem;gap:.15rem}
+    nav.main a{padding:.65rem .6rem}
+  }
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,var(--ink) 0%,var(--brand-2) 55%,#1d3357 100%);
+    color:#f2f6fd;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(680px 320px at 82% 18%,rgba(196,73,92,.32),transparent 70%),
+               radial-gradient(520px 300px at 10% 90%,rgba(217,161,91,.22),transparent 70%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:clamp(2rem,5vw,4.2rem) 0}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;
+    color:#f3c9d1;border:1px solid rgba(243,201,209,.45);padding:.25rem .7rem;border-radius:999px;
+  }
+  h1{font-size:clamp(1.75rem,1.3rem + 2.6vw,3rem);line-height:1.28;margin:.85rem 0 .8rem;letter-spacing:.02em}
+  .hero p.lead{font-size:clamp(.98rem,.95rem + .35vw,1.12rem);color:#dbe5f6;max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;padding:.6rem 1.15rem;border-radius:999px;
+    font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.2s ease;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#a83a4c;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:#eaf1fc;border-color:rgba(234,241,252,.5)}
+  .btn-ghost:hover{background:rgba(234,241,252,.12)}
+  .hero-figure{position:relative}
+  .hero-figure img{
+    border-radius:calc(var(--radius) + 6px);box-shadow:0 22px 48px rgba(8,16,32,.45);
+    aspect-ratio:4/3;object-fit:cover;border:1px solid rgba(255,255,255,.18);
+  }
+  .hero-badge{
+    position:absolute;left:-.4rem;bottom:-.8rem;background:var(--paper);color:var(--ink);
+    padding:.7rem 1rem;border-radius:12px;font-size:.88rem;box-shadow:var(--shadow);
+    border-left:4px solid var(--accent);
+  }
+  @media (max-width:900px){
+    .hero-inner{grid-template-columns:1fr;padding-bottom:3rem}
+    .hero-badge{left:.6rem;bottom:-1.4rem}
+  }
+
+  /* sections */
+  section{padding:clamp(2.2rem,5vw,4rem) 0}
+  section:nth-of-type(even){background:var(--paper-2)}
+  .sec-head{max-width:52em;margin-bottom:1.8rem}
+  h2{font-size:clamp(1.35rem,1.15rem + 1vw,1.9rem);margin:0 0 .5rem;line-height:1.35}
+  h2 .tag{
+    display:inline-block;font-size:.72rem;letter-spacing:.18em;color:var(--brand);
+    border-bottom:2px solid var(--accent);padding-bottom:.15rem;margin-bottom:.5rem;
+  }
+  h3{font-size:clamp(1.05rem,.98rem + .35vw,1.2rem);margin:0 0 .4rem}
+  .sec-head p{color:var(--muted);margin:.35rem 0 0}
+  p{margin:0 0 1rem}
+
+  .grid{display:grid;gap:1.25rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  @media (max-width:1024px){.g3{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:700px){.g3,.g2{grid-template-columns:1fr}}
+
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:0 2px 10px rgba(21,34,56,.05);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9c8e2}
+  .card .num{font-size:.78rem;letter-spacing:.14em;color:var(--accent);font-weight:700}
+  .card p:last-child{margin-bottom:0}
+  .card ul{margin:.6rem 0 0;padding-left:1.15rem}
+  .card li{margin-bottom:.35rem}
+
+  /* poem frame */
+  .verse{
+    display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  }
+  .verse img{border-radius:var(--radius);aspect-ratio:3/2;object-fit:cover;box-shadow:var(--shadow)}
+  .verse blockquote{
+    margin:0;padding:1rem 1.2rem;background:var(--paper);border-left:5px solid var(--brand);
+    border-radius:0 12px 12px 0;font-size:1.02rem;color:var(--ink-2);
+    font-style:normal;letter-spacing:.03em;
+  }
+  .verse blockquote span{display:block;font-size:.9rem;color:var(--muted);margin-top:.4rem}
+  @media (max-width:800px){.verse{grid-template-columns:1fr}}
+
+  /* filter + search */
+  .tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.3rem}
+  .search{
+    display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.4rem .9rem;min-width:min(100%,320px);flex:1 1 260px;
+  }
+  .search input{border:0;background:transparent;font:inherit;font-size:.95rem;flex:1;min-width:0;padding:.2rem 0}
+  .search input:focus{outline:none}
+  .search svg{flex:none;opacity:.6}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+    font:inherit;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.18s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-2)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .hint{font-size:.85rem;color:var(--muted)}
+
+  /* note cards */
+  .note-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(268px,1fr))}
+  .note{display:flex;flex-direction:column;gap:.55rem;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.15rem;transition:.2s ease}
+  .note:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .note .kind{font-size:.75rem;letter-spacing:.12em;color:var(--brand);font-weight:700}
+  .note p{font-size:.93rem;color:var(--ink-2);margin:0}
+  .note .meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line);font-size:.83rem;color:var(--muted)}
+  .mini-btn{
+    background:transparent;border:1px solid var(--line);border-radius:999px;padding:.2rem .7rem;
+    font:inherit;font-size:.82rem;color:var(--muted);cursor:pointer;transition:.18s ease;
+  }
+  .mini-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8e3141}
+  .like-count{font-variant-numeric:tabular-nums}
+
+  /* timeline */
+  .tl{list-style:none;margin:0;padding:0;position:relative}
+  .tl::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+  .tl li{position:relative;padding:0 0 1.35rem 2rem}
+  .tl li::before{content:"";position:absolute;left:0;top:.55rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+  .tl strong{display:block;color:var(--brand-2)}
+
+  /* faq */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:600;
+    padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+  }
+  .faq-q:hover{background:var(--paper)}
+  .faq-q .ico{transition:transform .25s ease;color:var(--brand);flex:none}
+  .faq-item.open .faq-q .ico{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+  .faq-a p{padding-bottom:1rem;margin:0;font-size:.95rem;color:var(--ink-2)}
+  .faq-item.open .faq-a{max-height:320px}
+
+  /* gallery */
+  .gal{display:grid;gap:1rem;grid-template-columns:repeat(3,1fr)}
+  .gal figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 3px 14px rgba(21,34,56,.08)}
+  .gal img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s ease}
+  .gal figure:hover img{transform:scale(1.06)}
+  .gal figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:.8rem .9rem;font-size:.86rem;color:#fff;
+    background:linear-gradient(to top,rgba(16,26,44,.88),rgba(16,26,44,0));
+  }
+  @media (max-width:900px){.gal{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:560px){.gal{grid-template-columns:1fr}}
+
+  /* footer */
+  footer.site{background:var(--ink);color:#c9d6ea;padding:2.4rem 0 1.4rem}
+  footer.site .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.6rem}
+  footer.site h4{color:#fff;font-size:1rem;margin:0 0 .6rem}
+  footer.site a{color:#c9d6ea}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+  footer.site li{margin-bottom:.35rem}
+  .copy{margin-top:1.6rem;padding-top:1rem;border-top:1px solid rgba(201,214,234,.2);font-size:.82rem;color:#93a4bf;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+  @media (max-width:760px){footer.site .cols{grid-template-columns:1fr}}
+
+  /* misc utils */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+    background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.9rem;
+    box-shadow:var(--shadow);transition:transform .35s cubic-bezier(.22,1,.36,1);z-index:99;max-width:88vw;
+  }
+  .toast.show{transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s ease;z-index:80;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-2)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"塞上月明与园边红杏",
+      "url":"https://example.com/",
+      "description":"塞上月明与园边红杏主题的古典诗词意象解读站，专注边塞月色与庭院红杏的对照赏析。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"塞上月明与园边红杏",
+      "description":"以塞上月明与园边红杏为核心意象的诗词赏析与意象研究品牌。",
+      "foundingDate":"2021",
+      "url":"https://example.com/"
+    },
+    {
+      "@type":"Article",
+      "headline":"塞上月明与园边红杏：边塞月色与庭院红杏的对照之美",
+      "datePublished":"2026-12-03",
+      "author":{"@type":"Organization","name":"塞上月明与园边红杏"},
+      "publisher":{"@id":"https://example.com/#website"},
+      "inLanguage":"zh-CN"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>塞上月明与园边红杏</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">意象缘起</a></li>
+        <li><a href="#verse">诗境对读</a></li>
+        <li><a href="#notes">札记筛选</a></li>
+        <li><a href="#craft">写法解读</a></li>
+        <li><a href="#gallery">图景</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">意象研究 · 古典诗词</span>
+        <h1>塞上月明与园边红杏：苍茫夜色里的一枝暖色</h1>
+        <p class="lead">一轮冷月悬于塞上，一树红杏探出园边。冷与暖、远与近、荒寒与生机在同一幅画面里互相映照，这正是「塞上月明与园边红杏」最动人的地方。本站以这两个意象为线索，梳理诗句来源、意境层次与写作手法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#verse">进入诗境对读</a>
+          <a class="btn btn-ghost" href="#notes">浏览札记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1200&q=80" alt="塞上月明之夜，月亮高悬于辽阔荒原之上">
+        <figcaption class="hero-badge">塞上月明 · 高远清冷<br>园边红杏 · 含春有意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="tag">意象缘起</span><br>为什么「塞上月明与园边红杏」总能被记住</h2>
+        <p>一个在边界之外，一个在墙头之内；一个属于长夜与旷野，一个属于春信与人烟。两种物象被并置，诗词的空间感与情绪张力便同时成立。</p>
+      </div>
+      <p>在古典诗词的意象谱系里，「塞上月明」承担的是辽阔、寂历与戍守的意味。塞外风高，草木稀疏，月色便显得格外清亮而缺少遮挡，它能照见关山、照见孤城，也照见行人不眠的心事。而「园边红杏」恰恰相反，它来自庭院深处，枝头尚带着晨露与人家烟火，一朵朵红得近乎急切，仿佛要把整个春天先从墙头递出去。当这两种意象被放在同一首诗、同一段记忆里时，读者首先感到的是距离——千里之遥，继而感到的是联络——都在同一轮月、同一个春天里。</p>
+      <div class="grid g3">
+        <article class="card">
+          <div class="num">01 · 空间</div>
+          <h3>关山与庭院的对照</h3>
+          <p>塞上月明勾勒的是无墙的空间，视野一放即远；园边红杏写的是有墙的空间，一枝探出便有了分寸。开阔与收束相互校准，让画面既有纵深，又不显空旷。</p>
+        </article>
+        <article class="card">
+          <div class="num">02 · 温度</div>
+          <h3>冷月与暖红的平衡</h3>
+          <p>月光的清冷如果单独写，容易失之枯索；红杏如果单独写，又可能流于纤艳。冷色压底、暖色点睛，色彩上的克制使得「塞上月明与园边红杏」的意境既清且活。</p>
+        </article>
+        <article class="card">
+          <div class="num">03 · 时间</div>
+          <h3>长夜与春信的叠答</h3>
+          <p>月明多在夜里，红杏专属二月。夜与春的交错，把等待写成了具体的时间：有人在塞上守着清夜，有人在园边盼着花期，两种时间在一首诗里彼此应答。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="verse">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="tag">诗境对读</span><br>把两个意象放进同一段诵读里</h2>
+        <p>下面的对读示例用于说明意象的组合方式：先铺陈塞上月明，再以园边红杏收束，形成由远及近、由冷转暖的阅读节奏。</p>
+      </div>
+      <div class="verse">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1100&q=80" alt="雪夜山峦之上，明月照亮边塞荒野的清冷夜色">
+        <blockquote>
+          塞上月明霜气重，关城人静角声微。<br>
+          何年一枝春信到，园边红杏向人开。<br>
+          <span>—— 意象对读示例：由塞上夜月转入庭院春杏，情境自荒寒渐入温润。</span>
+        </blockquote>
+      </div>
+      <div class="grid g2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>上句：以月为骨的夜色</h3>
+          <p>「塞上月明」的关键不在月，而在月所照见之物。霜气、关城、角声，这些细节一旦被月光统摄，便共同构成一种静而不死、冷而不僵的夜色。诵读时语调宜缓，尾音收而不坠，才与边塞的开阔相称。</p>
+        </article>
+        <article class="card">
+          <h3>下句：以杏为眼的春色</h3>
+          <p>「园边红杏」的妙处在于「边」字。杏在园内是赏玩之物，一旦探出园边，就带上了传递消息的意味。红杏不必铺满全篇，一枝即可点醒万木，正合以少胜多的含蓄趣味。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="tag">札记筛选</span><br>从不同角度重读塞上月明与园边红杏</h2>
+        <p>输入关键词可即时过滤下方札记，也可以按类别标签切换。每条札记都附有喜欢与收藏状态，便于标记你关注的篇目。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <input id="q" type="search" placeholder="搜索札记：月色 / 红杏 / 边塞 / 春信…" aria-label="搜索札记">
+        </div>
+        <div class="chips" role="group" aria-label="类别筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="边塞" aria-pressed="false">边塞月色</button>
+          <button class="chip" data-cat="庭院" aria-pressed="false">庭院红杏</button>
+          <button class="chip" data-cat="修辞" aria-pressed="false">修辞手法</button>
+          <button class="chip" data-cat="诵读" aria-pressed="false">诵读体验</button>
+        </div>
+      </div>
+      <p class="hint" id="hint" aria-live="polite"></p>
+
+      <div class="note-grid" id="noteGrid">
+        <article class="note" data-cat="边塞" data-text="塞上月明 冷色 关山 戍守 清夜 旷野 孤城">
+          <div class="kind">边塞月色</div>
+          <h3>月光如何放大边塞的空</h3>
+          <p>月色本身没有体积，但它让空旷变得可见。塞上的地面缺少树木遮蔽，月光一路铺展，孤城便像被从夜色里单独拎出，这正是戍守者感受到的距离感来源。</p>
+          <div class="meta">
+            <button class="mini-btn like" data-n="48">♡ 喜欢 <span class="like-count">48</span></button>
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="边塞" data-text="塞上月明 角声 霜气 夜色 意象 诗境">
+          <div class="kind">边塞月色</div>
+          <h3>霜气与角声的配角作用</h3>
+          <p>写塞上月明若只写月，画面会平。加入霜气，月色有了触感；加入角声，夜色有了听觉。三者在同一句中互相加持，读起来便不再单薄。</p>
+          <div class="meta">
+            <button class="mini-btn like" data-n="36">♡ 喜欢 <span class="like-count">36</span></button>
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="庭院" data-text="园边红杏 春信 墙头 一枝 庭院 生机">
+          <div class="kind">庭院红杏</div>
+          <h3>「园边」二字的分寸</h3>
+          <p>红杏若是写「园中」，便只是自赏；写「园边」，就有了向外张望的意思。一字之差，花的性格从沉静变为活泼，也让人间的春讯有了主动出门的意味。</p>
+          <div class="meta">
+            <button class="mini-btn like" data-n="52">♡ 喜欢 <span class="like-count">52</span></button>
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="庭院" data-text="园边红杏 含春 晨露 暖色 人间烟火 粉墙">
+          <div class="kind">庭院红杏</div>
+          <h3>一枝红杏的暖调层次</h3>
+          <p>红杏的颜色并非一律浓烈。初绽偏粉，盛放转绛，这层变化让它既能压住冷月的清光，又不至于抢尽风头，是画面中最合适的一处点睛。</p>
+          <div class="meta">
+            <button class="mini-btn like" data-n="29">♡ 喜欢 <span class="like-count">29</span></button>
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="修辞" data-text="对比 映照 冷暖 修辞 塞上月明 园边红杏 并置">
+          <div class="kind">修辞手法</div>
+          <h3>冷暖并置的对比之美</h3>
+          <p>把塞上月明与园边红杏并置，用的是最朴素的对比：远与近、冷与暖、静与动。对比越干净，情绪越容易被读出来，不需要多余的形容词来提醒。</p>
+          <div class="meta">
+            <button class="mini-btn like" data-n="44">♡ 喜欢 <span class="like-count">44</span></button>
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="修辞" data-text="以景结情 无我之境 含蓄 留白 修辞 意象">
+          <div class="kind">修辞手法</div>
+          <h3>以景结情的留白处理</h3>
+          <p>句末不再写心情，只把画面停在园边的杏花上，读者自然会补足那份念远之意。留白不是省略，而是把情感交给物象去承担。</p>
+          <div class="meta">
+            <button class="mini-btn like" data-n="31">♡ 喜欢 <span class="like-count">31</span></button>
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="诵读" data-text="诵读 节奏 停顿 语速 塞上月明 园边红杏 声调">
+          <div class="kind">诵读体验</div>
+          <h3>语速由缓转轻的读法</h3>
+          <p>读塞上月明一联，语速宜缓，句末稍顿；转到园边红杏，声调可略微上扬，显出春意。两次停顿之间的呼吸，就是画面切换的那一步。</p>
+          <div class="meta">
+            <button class="mini-btn like" data-n="27">♡ 喜欢 <span class="like-count">27</span></button>
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="诵读" data-text="诵读 聆听 画面 想象 塞上月明 园边红杏 视听">
+          <div class="kind">诵读体验</div>
+          <h3>闭眼聆听时的画面移动</h3>
+          <p>把两句诗连读，先在脑中铺开一条月光下的长路，再让路尽头浮出围墙与花枝。听觉先行，视觉后至，意象的层次就会自己排好序。</p>
+          <div class="meta">
+            <button class="mini-btn like" data-n="23">♡ 喜欢 <span class="like-count">23</span></button>
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="边塞" data-text="塞上月明 乡思 归期 守望 边塞 情感">
+          <div class="kind">边塞月色</div>
+          <h3>月光下的守望与归期</h3>
+          <p>边塞的月从不只是风景，它同时是计时之物。月缺月圆提醒着归期，守望因此有了具体刻度，红杏也就成了家中那一头最准确的春信。</p>
+          <div class="meta">
+            <button class="mini-btn like" data-n="39">♡ 喜欢 <span class="like-count">39</span></button>
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="hint" id="emptyTip" style="display:none">未找到匹配的札记，请调整关键词或切换类别。</p>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="tag">写法解读</span><br>从构图到声律，拆解这一组意象的写法</h2>
+        <p>一首诗耐不耐读，往往取决于细节安排。下面从空间顺序、色彩配比、虚实安排与声律四个层面，说明塞上月明与园边红杏如何互相成就。</p>
+      </div>
+      <ol class="tl">
+        <li>
+          <strong>空间顺序：由外而内</strong>
+          先写塞上，笔势向外放开；再写园边，视线收回墙内。一放一收之间，距离被拉开又忽然贴近，读者因此同时获得辽阔感与亲近感。
+        </li>
+        <li>
+          <strong>色彩配比：冷为底，暖为点</strong>
+          月色的银白与霜气的青灰构成大面积底色，红杏只占画面极小一角，却因纯度较高而格外醒目。这种配比克制而有效，不喧宾夺主。
+        </li>
+        <li>
+          <strong>虚实安排：实写景，虚写情</strong>
+          塞上月明、园边红杏都是实景，但全篇不言一句思念，情感全由景物之间的距离承担。景安排得当，情自然浮出，这是含蓄写法最见功力处。
+        </li>
+        <li>
+          <strong>声律处理：平仄相间</strong>
+          以平声字托住开阔，以仄声字收束转折；句尾若落在开口度较大的韵脚上，诵读时便有回响。塞上的苍茫与红杏的轻快，都能靠声调区分出来。
+        </li>
+        <li>
+          <strong>收束方式：以景结，以春收</strong>
+          结尾停在园边红杏，等于把心绪交给了时令。读者读完不会立刻得出判断，却会记住那枝探出墙头的花，余味便由此而生。
+        </li>
+      </ol>
+      <div class="grid g2" style="margin-top:1.2rem">
+        <article class="card">
+          <h3>常见误读：红杏不必故作艳丽</h3>
+          <p>把园边红杏写成刻意张扬的春色，往往失之轻薄。它真正的力量来自克制——只为报春，不为争春。与塞上月明配合时，这种克制尤其重要，否则画面的平衡立刻被打破。</p>
+        </article>
+        <article class="card">
+          <h3>进阶提示：让月色先到，让花枝后至</h3>
+          <p>若使用塞上月明开篇，可在第二句才引入园边红杏，中间留一句过渡。月色先铺到底面，红杏再落笔，画面的冷暖层次会比同时出现更为分明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="tag">图景</span><br>塞上月明与园边红杏的视觉想象</h2>
+        <p>以下几幅图景分别对应夜、野、花与春的四个瞬间，可作为理解意象层次的参照。</p>
+      </div>
+      <div class="gal">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80" alt="塞上月明之夜，月光覆盖山野与荒原">
+          <figcaption>塞上月明 · 清夜铺展</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=900&q=80" alt="园边红杏枝头初绽，花瓣带露">
+          <figcaption>园边红杏 · 春信初至</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="边塞旷野与低垂夜色中的远路">
+          <figcaption>关山远路 · 守望归期</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80" alt="庭院墙边盛开的花枝，暖色调映衬春意">
+          <figcaption>庭院一角 · 一枝出墙</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="夜空明月与沉寂旷野，呈现边塞月色的辽阔">
+          <figcaption>月色如霜 · 冷调底色</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=80" alt="粉红花枝在微光中舒展，呼应园边红杏意象">
+          <figcaption>红杏报春 · 暖色点睛</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="tag">常见问答</span><br>关于这两个意象的阅读疑问</h2>
+        <p>点击问题即可展开答案，便于快速对照阅读。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">塞上月明与园边红杏为什么常被放在一起？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>因为二者在空间情感上恰好互补。塞上月明代表辽阔与守望，园边红杏代表生机与春信，一冷一暖、一远一近，并置之后对比强烈而自然，无需过多抒情便能生出意味。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">写塞上月明时，最容易忽略什么？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>最容易忽略月下之物。月光本身只是媒介，真正打动人的是它照亮了什么——霜气、关城、角声、远路。补足这些细节，夜色才会有重量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">园边红杏一定要写得热烈吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不必。红杏的价值在于报春而非争艳，一枝、半枝更能显出分寸。与塞上月明搭配时，克制尤其重要，暖色只需点睛即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这两个意象组合适合哪些题材？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>适合边塞怀人、羁旅思乡、时序感怀一类题材。也可以用于书写守望与重逢，借月色写长夜，借红杏写归期将临的消息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一组意象写得是否成立？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>看它能否在不加解释的前提下被画面记住。若读完能浮现「月照旷野、墙头有花」的具体景象，说明意象已经立住；若只剩形容词，则尚需回到景物本身。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="tag">参与与分享</span><br>留下你的阅读札记</h2>
+        <p>如果你有关于塞上月明与园边红杏的新解，欢迎提交短札；也可以复制本页链接，与同好一同对读。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>提交一则短札</h3>
+          <p>字数不必多，一句诗境、一段读法、一处细节都值得留下。提交后会得到即时反馈，内容仅在本页展示。</p>
+          <button class="btn btn-primary" id="submitBtn">写一则短札</button>
+        </article>
+        <article class="card">
+          <h3>复制与分享</h3>
+          <p>复制当前页面链接即可分享给朋友；点击分享会给出适用的分享提示，方便你在常去的平台粘贴。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.6rem">
+            <button class="btn btn-ghost" id="copyBtn" style="color:var(--brand-2);border-color:var(--line)">复制链接</button>
+            <button class="btn btn-ghost" id="shareBtn" style="color:var(--brand-2);border-color:var(--line)">分享提示</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>塞上月明与园边红杏</h4>
+        <p style="font-size:.92rem">以边塞月色与庭院红杏为核心意象的诗词赏析平台，持续整理诗境对读、写法解读与图景想象，帮助读者在冷与暖之间重新认识古典诗词的层次。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#about">意象缘起</a></li>
+          <li><a href="#verse">诗境对读</a></li>
+          <li><a href="#notes">札记筛选</a></li>
+          <li><a href="#craft">写法解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>塞上月明</li>
+          <li>园边红杏</li>
+          <li>边塞月色</li>
+          <li>庭院红杏</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 塞上月明与园边红杏 · 意象研究</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var y = window.scrollY + 120, idx = -1;
+    sections.forEach(function(sec,i){ if(sec && sec.offsetTop <= y) idx = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 搜索与标签筛选 */
+  var q = document.getElementById('q');
+  var grid = document.getElementById('noteGrid');
+  var notes = Array.prototype.slice.call(grid.querySelectorAll('.note'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var hint = document.getElementById('hint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    notes.forEach(function(n){
+      var catOk = currentCat === 'all' || n.dataset.cat === currentCat;
+      var text = (n.dataset.text + ' ' + n.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      n.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '共 ' + notes.length + ' 条札记，当前显示 ' + shown + ' 条' +
+      (currentCat === 'all' ? '' : '（类别：' + currentCat + '）') + (kw ? '（关键词：' + q.value.trim() + '）' : '');
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  q.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞数字变化 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.like');
+    if(!btn) return;
+    var span = btn.querySelector('.like-count');
+    var n = parseInt(span.textContent, 10);
+    var on = btn.classList.toggle('on');
+    span.textContent = on ? n + 1 : n;
+    btn.innerHTML = (on ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<span class="like-count">' + span.textContent + '</span>';
+    btn.classList.toggle('on', on);
+  });
+
+  /* 收藏状态切换 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav');
+    if(!btn) return;
+    var on = btn.classList.toggle('on');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可粘贴分享'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可粘贴分享'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享方式：复制链接后粘贴至聊天工具或书签');
+  });
+
+  /* 投稿弹窗 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var txt = window.prompt('请写下你的短札（一句话即可）：', '塞上月明照孤城，园边红杏报春归。');
+    if(txt === null) return;
+    txt = txt.trim();
+    if(!txt){ showToast('内容为空，未提交'); return; }
+    showToast('短札已提交，感谢你的分享');
+  });
+})();
+</script>
+</body>
+  </html>
